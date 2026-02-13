@@ -1,0 +1,38 @@
+
+services:
+
+  smarttv:
+    image: instituteiptv/smart-v1:latest
+    container_name: smart-v1
+    ports:
+      - "5050:5050"
+    environment:
+      SMART_FILE: /app/smart.txt
+      SMART_CUSTOM_TOKEN: 123
+    restart: always
+
+  fetcher:
+    image: python:3.11-alpine
+    container_name: iptv-fetcher
+    volumes:
+      - ./sources:/sources
+      - ./data:/data
+    command: |
+      sh -c "
+      pip install --no-cache-dir requests &&
+      python3 /sources/smarttv.py &&
+      python3 /sources/dtradio.py &&
+      python3 /sources/github.py
+      "
+    restart: unless-stopped
+
+  proxy:
+    build: ./app   # Flask 代理目录
+    container_name: iptv-proxy
+    ports:
+      - "18080:8080"
+    environment:
+      HOST_LAN_IP: "localhost"  # 宿主机局域网 IP
+    volumes:
+      - ./data:/data  # JSON 文件挂载到代理
+    restart: unless-stopped

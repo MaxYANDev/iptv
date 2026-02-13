@@ -1,0 +1,114 @@
+[
+  {
+    "name": "新增活动直播拉流",
+    "url": "https://live2.dtradio.com.cn/dtgbdst/playlist.m3u8?_upt=c61c27a21770957938",
+    "group": "DTRadio",
+    "logo": "http://img.dtradio.com.cn/20260212b93d45a4b097ea5b43ba963f478b8437.png",
+    "resolution": "SD",
+    "epg": "新增活动直播拉流"
+  },
+  {
+    "name": "经济文艺广播",
+    "url": "https://live.dtradio.com.cn/aac_jjwh/playlist.m3u8?_upt=7c7bdeed1770957938",
+    "group": "DTRadio",
+    "logo": "http://img.dtradio.com.cn/202407177e5d6e9be0d1a19b83c25bfd7e684ace.jpg",
+    "resolution": "SD",
+    "epg": "经济文艺广播"
+  },
+  {
+    "name": "经济文艺可视化广播",
+    "url": "https://live2.dtradio.com.cn/1000/playlist.m3u8?_upt=3630545f1770957938",
+    "group": "DTRadio",
+    "logo": "http://img.dtradio.com.cn/20240103a4a8ef2199f7253bdcc2402e58ca66e7.jpg",
+    "resolution": "SD",
+    "epg": "经济文艺可视化广播"
+  },
+  {
+    "name": "推推",
+    "url": "https://live2.dtradio.com.cn/hdzb3/playlist.m3u8?_upt=3258cbf71770957938",
+    "group": "DTRadio",
+    "logo": "http://img.dtradio.com.cn/20230203db6b8f97d1017b90ff66af6c2c1531c3.png",
+    "resolution": "SD",
+    "epg": "推推"
+  },
+  {
+    "name": "新活动直播推",
+    "url": "https://live.dtradio.com.cn/dtrmt/playlist.m3u8?_upt=5b5d7e901770957938",
+    "group": "DTRadio",
+    "logo": "http://img.dtradio.com.cn/20220211603893e041a5c89bc7901edd6a05df1f.png",
+    "resolution": "SD",
+    "epg": "新活动直播推"
+  },
+  {
+    "name": "电子商务师拉流",
+    "url": "https://live2.dtradio.com.cn/dzsws/playlist.m3u8?_upt=88f7d8751770957938",
+    "group": "DTRadio",
+    "logo": "http://img.dtradio.com.cn/202008128898dd86b511a09045d88c117dca9ba7.png",
+    "resolution": "SD",
+    "epg": "电子商务师拉流"
+  },
+  {
+    "name": "活动直播推",
+    "url": "https://live2.dtradio.com.cn/hdzb/playlist.m3u8?_upt=16a834441770957938",
+    "group": "DTRadio",
+    "logo": "http://img.dtradio.com.cn/20200808fd8d4992b09297bed1c54c728e4be9d1.png",
+    "resolution": "SD",
+    "epg": "活动直播推"
+  },
+  {
+    "name": "新闻综合频道",
+    "url": "https://live.dtradio.com.cn/xwzh/playlist.m3u8?_upt=dc4287031770957938",
+    "group": "DTRadio",
+    "logo": "http://img.dtradio.com.cn/202108133565912000360b20a262fb72f4fecbb3.png",
+    "resolution": "SD",
+    "epg": "新闻综合频道"
+  },
+  {
+    "name": "公共频道",
+    "url": "https://live.dtradio.com.cn/ggpd/playlist.m3u8?_upt=648cacde1770957938",
+    "group": "DTRadio",
+    "logo": "http://img.dtradio.com.cn/20200805fc4f2340850992cfd563d2ef3e8fed30.png",
+    "resolution": "SD",
+    "epg": "公共频道"
+  },
+  {
+    "name": "大同生活频道",
+    "url": "https://live.dtradio.com.cn/mdsh/playlist.m3u8?_upt=829980d91770957938",
+    "group": "DTRadio",
+    "logo": "http://img.dtradio.com.cn/20200805b5f06d439c3d20f87c0a8aac2c21dbb0.png",
+    "resolution": "SD",
+    "epg": "大同生活频道"
+  },
+  {
+    "name": "新闻综合广播",
+    "url": "https://live.dtradio.com.cn/aac_zhgb/playlist.m3u8?_upt=cd8fe0ab1770957938",
+    "group": "DTRadio",
+    "logo": "http://img.dtradio.com.cn/202008051620a066ec11e7251286da5d9122f9af.png",
+    "resolution": "SD",
+    "epg": "新闻综合广播"
+  },
+  {
+    "name": "新闻综合可视化广播",
+    "url": "https://live2.dtradio.com.cn/987/playlist.m3u8?_upt=d85f89921770957938",
+    "group": "DTRadio",
+    "logo": "http://img.dtradio.com.cn/20230921bd00dba17261eff711ac82d0b3c13c89.png",
+    "resolution": "SD",
+    "epg": "新闻综合可视化广播"
+  },
+  {
+    "name": "交通广播",
+    "url": "https://live.dtradio.com.cn/aac_jtgb/playlist.m3u8?_upt=def8688c1770957938",
+    "group": "DTRadio",
+    "logo": "http://img.dtradio.com.cn/202008072dbff06b3e4988d9d80de2699b62b748.png",
+    "resolution": "SD",
+    "epg": "交通广播"
+  },
+  {
+    "name": "交通可视化广播",
+    "url": "https://live2.dtradio.com.cn/999/playlist.m3u8?_upt=4269346b1770957938",
+    "group": "DTRadio",
+    "logo": "http://img.dtradio.com.cn/20230921ef8d878a71ed403ab3d6ecd6e1f64a54.png",
+    "resolution": "SD",
+    "epg": "交通可视化广播"
+  }
+]
